@@ -18,11 +18,7 @@ public String validateWeeklyReview(
     {
         OADBTransaction txn = getOADBTransaction();
 
-        String sql =
-            "BEGIN " +
-            "XXITS_VALIDATE_WEEKLY_REVIEW(" +
-            "?, ?, ?, ?, ?, ?, ?, ?); " +
-            "END;";
+        String sql ="BEGIN " +"XXITS_VALIDATE_WEEKLY_REVIEW(" +"?, ?, ?, ?, ?, ?, ?, ?); " +"END;";
 
         cs = txn.createCallableStatement(sql, 1);
 
