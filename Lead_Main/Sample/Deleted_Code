@@ -29,3 +29,70 @@
                                         OAWebBeanConstants.IGNORE_MESSAGES
                                     );
         }
+
+
+
+              // 1 and 1 monthly call navigation
+        if(event.equals("nav1and1"))
+          {
+              System.out.println("navicate to monthlycall");
+              pageContext.setForwardURL(
+                                        "OA.jsp?page=/xxits/oracle/apps/xxitscust/lead/monthlycall/webui/SearchPG" ,
+                                          null                                                                ,
+                                          OAWebBeanConstants.KEEP_MENU_CONTEXT                                ,
+                                          null                                                                ,
+                                          null                                                                ,
+                                          false                                                               ,
+                                          OAWebBeanConstants.ADD_BREAD_CRUMB_YES                              ,
+                                          OAWebBeanConstants.IGNORE_MESSAGES
+                                      );
+            }
+    
+      // Employee dashboard navigation
+      if(event.equals("navempdash"))
+        {
+            System.out.println("navicate to Employee Dashboard");
+            pageContext.setForwardURL(
+                                      "OA.jsp?page=/xxits/oracle/apps/xxitscust/lead/common/webui/EmployeePG" ,
+                                        null                                                                ,
+                                        OAWebBeanConstants.KEEP_MENU_CONTEXT                                ,
+                                        null                                                                ,
+                                        null                                                                ,
+                                        false                                                               ,
+                                        OAWebBeanConstants.ADD_BREAD_CRUMB_YES                              ,
+                                        OAWebBeanConstants.IGNORE_MESSAGES
+                                    );
+          }
+          
+          
+          
+            if(event.equals("navleadreview"))
+        {
+            System.out.println("navicating to Lead weekly review page");
+            pageContext.setForwardURL(
+                                      "OA.jsp?page=/xxits/oracle/apps/xxitscust/lead/leadreview/webui/SearchPG" ,
+                                        null                                                                ,
+                                        OAWebBeanConstants.KEEP_MENU_CONTEXT                                ,
+                                        null                                                                ,
+                                        null                                                                ,
+                                        false                                                               ,
+                                        OAWebBeanConstants.ADD_BREAD_CRUMB_YES                              ,
+                                        OAWebBeanConstants.IGNORE_MESSAGES
+                                    );
+        }
+        
+      if(event.equals("navempdash"))
+        {
+            System.out.println("navicate to Employee Dashboard");
+            pageContext.setForwardURL(
+                                      "OA.jsp?page=/xxits/oracle/apps/xxitscust/lead/common/webui/EmployeePG" ,
+                                        null                                                                ,
+                                        OAWebBeanConstants.KEEP_MENU_CONTEXT                                ,
+                                        null                                                                ,
+                                        null                                                                ,
+                                        false                                                               ,
+                                        OAWebBeanConstants.ADD_BREAD_CRUMB_YES                              ,
+                                        OAWebBeanConstants.IGNORE_MESSAGES
+                                    );
+          }
+
