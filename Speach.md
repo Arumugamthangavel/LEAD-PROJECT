@@ -18,7 +18,9 @@ The primary objective of this project is to develop a centralized application th
 Currently, these activities involve different information sources and tracking processes. Our objective is to bring the relevant information into one centralized application, providing better visibility, accountability and management.
 
 Our project is being developed using Oracle Application Framework, integrated with the Oracle EBS environment."
+````
 2. Understanding and requirement analysis
+```
 "Initially, our team focused on understanding the Business Requirements Document and identifying the functionality expected from each module.
 
 We reviewed the different modules, their fields, validations, lookup values, buttons, navigation requirements and approval workflows.
@@ -26,7 +28,9 @@ We reviewed the different modules, their fields, validations, lookup values, but
 Based on this analysis, we divided the application into functional areas and assigned development responsibilities among the team members.
 
 We also started planning the common application structure so that the pages developed by different team members would follow a consistent design and navigation approach."
+```
 3. Work completed so far
+```
 "Let me walk you through the progress made so far.
 
 First, we worked on the application structure and page flow. We identified how users would navigate from the login page to their respective dashboards and functional pages.
@@ -42,7 +46,9 @@ We also started implementing the Lead Weekly Review module. Its Search Page stru
 Similarly, we have started designing the One-to-One Monthly Call module, including its Search and Create Page layouts.
 
 We have also explored custom XSS styling to improve the appearance of OAF pages and maintain consistency across the application."
+```
 4. Team-wide Time Tracker
+```
 "Alongside the application development, we are also using the team's common Time Tracker to maintain visibility into daily activities and working hours.
 
 The tracker helps us record individual contributions, daily tasks, working hours, holidays and attendance-related information.
@@ -50,7 +56,9 @@ The tracker helps us record individual contributions, daily tasks, working hours
 This gives the team and management a common reference for reviewing work progress and identifying pending activities.
 
 We are treating accurate status updates as an important part of project accountability."
+```
 5. Current development status
+```
 "At this stage, our primary focus is moving from page design and initial page development towards complete functional implementation.
 
 Some of the page structures and navigation flows have been established, while other modules are still undergoing design and development.
@@ -60,7 +68,9 @@ We are also considering the application's role-based access model.
 The current agreed direction is that the CEO will have the broadest access, Directors will have restricted access compared with the CEO, and Leads will have access to their own information and the information of employees reporting under them.
 
 The detailed permissions and backend enforcement still need to be finalized."
+```
 6. Pending activities
+```
 "Now, coming to the pending activities.
 
 Our remaining work can be grouped into a few major areas.
@@ -86,7 +96,9 @@ Fifth, integration and testing.
 Once individual modules are ready, we need to integrate them, perform functional testing, validate navigation and verify the application against the BRD.
 
 Finally, we need to address any issues identified during testing and prepare the application for reviewer validation."
+```
 7. Next steps and closing
+```
 "Our immediate next priority is to complete the assigned page designs and their navigation flows, followed by backend integration and functional implementation.
 
 We will then focus on module-level testing, integration testing, fixing identified issues and validating the application against the business requirements.
