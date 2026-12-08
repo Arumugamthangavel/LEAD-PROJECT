@@ -11,13 +11,19 @@ Speech:
 ````
 "Good morning, everyone.
 
-Today, we are here to present the progress of our OPERATION LEAD project, which stands for Leadership Execution Accountability and Development.
+Today, we are here to present the progress of our OPERATION LEAD project,
+ which stands for Leadership Execution Accountability and Development.
 
-The primary objective of this project is to develop a centralized application that helps the organization manage employee information, performance, attendance, learning, recognition, project details, risks, escalations and other leadership-related activities.
+The primary objective of this project is to develop a centralized application
+that helps the organization manage employee information, performance, attendance, learning, recognition, project details, risks, escalations
+and other leadership-related activities.
 
-Currently, these activities involve different information sources and tracking processes. Our objective is to bring the relevant information into one centralized application, providing better visibility, accountability and management.
+Currently, these activities involve different information sources and tracking processes.
+ Our objective is to bring the relevant information into one centralized application, providing
+better visibility, accountability and management.
 
-Our project is being developed using Oracle Application Framework, integrated with the Oracle EBS environment."
+Our project is being developed using Oracle Application Framework,
+integrated with the Oracle EBS environment."
 ````
 2. Understanding and requirement analysis
 ```
