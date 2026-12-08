@@ -16,13 +16,9 @@ For Now, we call them user.
 
 
 `````
-
-
 Oracle Home
-
   Login  ITSADMIN
   pwd    
-
 
     Resp
       ITS_A
