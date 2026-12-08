@@ -110,5 +110,10 @@ Oracle Home
   While Login, we also need to identify if they are lead or Director or CEO.
   if lead login, it shoould display their profile in employee dashboard and their team dashboard and their manager dashboard(Who is lead for them.Lead have lead too)
   If director login, It should display their profile in employee, team member in team dash and thier lead(which would be default CEO)
-  If ceo login, he can see 
-  
+  If ceo login, he can see everyone. but, we have to make best UI design for him. 
+
+
+** Need Code for that in employee controller **
+
+
+
