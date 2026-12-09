@@ -1,199 +1,121 @@
-For the 11 December 2026 reviewer presentation, I recommend presenting it as a team project status review, not as an individual achievement report.
+# OPERATION LEAD
+## Leadership Execution Accountability & Development
+**Project Status Review | 11 December 2026**
 
-The story should be: What we understood, what we have designed and developed, what is currently in progress, and what remains before delivery.
+### 1. Opening and Project Introduction
 
-I've based this on the latest confirmed project updates available through 8 December. I've deliberately avoided claiming that unfinished backend work is complete.
-OPERATION LEAD: Reviewer Presentation Speech
-Suggested duration: 5 to 7 minutes | Audience: Project Reviewer and Management
-```
-1. Opening and project introduction
-Speech:
+Good morning, everyone.
 
-````
-"Good morning, everyone.
+Today, we are here to present the progress of our project, **OPERATION LEAD**, which stands for Leadership Execution Accountability and Development.
 
-Today, we are here to present the progress of our OPERATION LEAD project,
- which stands for Leadership Execution Accountability and Development.
+The main objective of this project is to develop a centralized application that helps the organization manage and monitor various employee and leadership-related activities.
 
-The primary objective of this project is to develop a centralized application
-that helps the organization manage employee information, performance, attendance, learning, recognition, project details, risks, escalations
-and other leadership-related activities.
+This includes employee information, performance, attendance, learning and development, recognition, appraisals, promotions, project details, risks and escalations.
 
-Currently, these activities involve different information sources and tracking processes.
- Our objective is to bring the relevant information into one centralized application, providing
-better visibility, accountability and management.
+The idea behind this application is to bring these different activities into a single platform, making information more accessible and helping management improve visibility, accountability and decision-making.
 
-Our project is being developed using Oracle Application Framework,
-integrated with the Oracle EBS environment."
+We are developing this application using Oracle Application Framework, integrated with the Oracle E-Business Suite environment.
 
-```
-2. Understanding and requirement analysis
-````
-"Initially, our team focused on understanding the Business Requirements Document and identifying the functionality expected from each module.
+### 2. Requirement Understanding and Analysis
 
-We reviewed the different modules, their fields, validations, lookup values, buttons, navigation requirements and approval workflows.
+Before starting the development, our team focused on understanding the Business Requirements Document.
 
-Based on this analysis, we divided the application into functional areas and assigned development responsibilities among the team members.
+We went through the requirements of each module and identified the expected functionalities, page fields, validations, dropdowns, List of Values, button actions and navigation flows.
 
-We also started planning the common application structure so that the pages developed by different team members would follow a consistent design and navigation approach."
-```
-3. Work completed so far
-```
-"Let me walk you through the progress made so far.
+We also studied how different users would interact with the application based on their responsibilities and organizational hierarchy.
 
-First, we worked on the application structure and page flow. We identified how users would navigate from the login page to their respective dashboards and functional pages.
+After understanding the requirements, we divided the application into different functional modules and allocated development responsibilities among the team members.
 
-Second, we started designing the user interface using Oracle JDeveloper. We focused on maintaining a consistent layout, including headers, navigation menus, search regions, create regions and dashboard sections.
+We also started establishing a common application structure to ensure consistency in the user interface, navigation and overall development approach across the team.
 
-Third, we worked on the Login Page design, keeping the latest agreed user interface limited to Username and Password.
+### 3. Application Design and Development Progress
 
-Fourth, we worked on the Employee Dashboard and Manager Dashboard designs, focusing on how employee information and team-level information should be presented.
+Moving on to the development progress, our team has started translating the identified requirements into actual OAF page structures.
 
-We also started implementing the Lead Weekly Review module. Its Search Page structure is working, and we have developed the Create Page structure. We are continuing with the UI refinements and navigation between these pages.
+Initially, we focused on the overall application flow, particularly how users would enter the application and navigate to their respective dashboards and functional modules.
 
-Similarly, we have started designing the One-to-One Monthly Call module, including its Search and Create Page layouts.
+We worked on the Login Page design, with the latest agreed interface containing two fields: Username and Password.
 
-We have also explored custom XSS styling to improve the appearance of OAF pages and maintain consistency across the application."
-```
-4. Team-wide Time Tracker
-```
-"Alongside the application development, we are also using the team's common Time Tracker to maintain visibility into daily activities and working hours.
+We also started working on the Employee Dashboard and Manager Dashboard layouts, focusing on presenting employee-level and team-level information in a structured manner.
 
-The tracker helps us record individual contributions, daily tasks, working hours, holidays and attendance-related information.
+Coming to the Lead Weekly Review module, we have established the Search Page structure, which supports displaying and searching existing records. We have also developed the initial Create Page structure and are continuing with its UI refinements and navigation between the Search and Create Pages.
 
-This gives the team and management a common reference for reviewing work progress and identifying pending activities.
+Similarly, the One-to-One Monthly Call module is currently undergoing its page design and development.
 
-We are treating accurate status updates as an important part of project accountability."
-```
-5. Current development status
-```
-"At this stage, our primary focus is moving from page design and initial page development towards complete functional implementation.
+Alongside these activities, we have explored custom XSS styling to improve the appearance of our OAF pages, including headers, navigation menus, tables, buttons and dashboard sections.
 
-Some of the page structures and navigation flows have been established, while other modules are still undergoing design and development.
+Our objective is to maintain a consistent user experience across all the modules developed by different team members.
 
-We are also considering the application's role-based access model.
+### 4. Team Activity and Time Tracker
 
-The current agreed direction is that the CEO will have the broadest access, Directors will have restricted access compared with the CEO, and Leads will have access to their own information and the information of employees reporting under them.
+Apart from application development, we are also maintaining a common team Time Tracker.
 
-The detailed permissions and backend enforcement still need to be finalized."
-```
-6. Pending activities
-```
-"Now, coming to the pending activities.
+This helps us record daily activities, working hours, holidays and attendance-related information.
 
-Our remaining work can be grouped into a few major areas.
+It provides a common reference for understanding what each team member is working on, tracking daily progress and identifying pending activities.
 
-First, backend development.
+We consider this an important part of maintaining transparency and accountability throughout the project.
 
-We need to complete the database integration, View Objects, Entity Objects, Application Modules and Controller-level functionality wherever applicable.
+### 5. Current Development Direction
 
-Second, validations and business logic.
+As we progress, our focus is gradually moving from understanding requirements and designing pages towards implementing the actual business functionality.
 
-We need to implement the required field validations, dropdowns, List of Values, date validations and database-side validation procedures.
+One important area we have been discussing is role-based access and the approval workflow.
 
-Third, CRUD functionality.
+The application needs to support different organizational roles, including Employees, Leads, Directors and the CEO.
 
-We need to complete and verify Create, Search, View, Update and other applicable operations across the modules.
+Each role should have access to information and actions based on its position in the organizational hierarchy.
 
-Fourth, role-based access.
+For example, employees should be able to view their own information, while Leads should be able to access their own information and the information of employees reporting to them.
 
-We need to implement and test the access restrictions for different organizational roles, ensuring users can only access authorized information and actions.
+We have also further understood the requirement for a multi-level approval process.
 
-Fifth, integration and testing.
+When a Lead submits a record, it should move to the first-level approver, which is the Director. Once approved, it should move to the second-level approver, which is the CEO.
 
-Once individual modules are ready, we need to integrate them, perform functional testing, validate navigation and verify the application against the BRD.
+The respective approvers should be able to review the submitted information and either approve or reject it.
 
-Finally, we need to address any issues identified during testing and prepare the application for reviewer validation."
-```
-7. Next steps and closing
-```
-"Our immediate next priority is to complete the assigned page designs and their navigation flows, followed by backend integration and functional implementation.
+We are currently working towards translating this workflow understanding into the application's technical design and implementation.
 
-We will then focus on module-level testing, integration testing, fixing identified issues and validating the application against the business requirements.
+This is an important part of the project because the application should not only display information but also support the organization's actual management and approval processes.
 
-Our goal is not just to develop individual OAF pages, but to deliver a consistent and functional application that meets the intended business requirements.
+### 6. Pending Activities and Remaining Work
 
-That concludes our current progress update.
+Coming to the remaining work, there are several important areas that we need to complete before delivery.
 
-Thank you. We are happy to receive your feedback and suggestions."
+**First, database integration and backend development.**
 
+We need to complete the required View Objects, Entity Objects and Application Modules and establish proper connectivity between the OAF pages and the database.
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Second, business validations and functionality.**
 
+We need to implement the required field validations, dropdowns, List of Values, date validations and backend validation procedures according to the BRD.
 
-Recommended PPT structure
-I would keep the presentation to around 8 slides. Don't put the entire speech on the slides. The slides should support what you say.
-Slide 1: Title
-Introduction
+**Third, CRUD operations.**
 
+We need to complete and verify the Create, Search, View and Update functionalities across the respective modules, along with other applicable operations.
 
-OPERATION LEAD
+**Fourth, role-based access and approval workflow.**
 
-Leadership Execution Accountability & Development
+We need to implement the access restrictions for different organizational roles and ensure that the approval process works correctly from Lead submission through Director review and final CEO approval.
 
-ITS | Project Status Review | 11 December 2026
+**Finally, integration and testing.**
 
-Slide 2: Project Overview
-- Project objective
-- Business problem addressed
-- Oracle OAF and Oracle EBS technology
-- Centralized employee and project management
-  
-  Slide 3: Requirement Analysis
-- BRD review
-- Module identification
-- Field and validation analysis
-- Team responsibility allocation
-  
-  Slide 4: Work Completed
-- Application page flow and navigation planning
-- Initial Login Page design
-- Dashboard wireframes
-- Lead Weekly Review Search Page structure
-- Create Page structure
-- Initial XSS styling
-  
-  Slide 5: Current Development
-- Lead Weekly Review UI refinement
-- One-to-One Monthly Call page design
-- Search/Create navigation
-- Dashboard and menu design
-- Role-based access planning
-  
-  Slide 6: Team Time Tracker
-- Daily activity tracking
-- Working hours
-- Attendance and holiday tracking
-- Team-level progress visibility
-  
-  Slide 7: Pending Activities
-- Database integration
-- VO, EO and AM implementation
-- PL/SQL validations
-- LOVs and dropdowns
-- CRUD operations
-- Role-based security
-- Integration and testing
-  
-  Slide 8: Next Steps and Conclusion
-- Complete UI development
-- Complete backend implementation
-- Integrate modules
-- Perform testing
-- Reviewer feedback and improvements
+Once the individual modules are functionally ready, we need to integrate them, verify page navigation, test the business scenarios and validate the application against the original requirements.
 
-Important: How to present progress honestly
-Use this distinction when preparing the actual status slide:
-Status	What we can currently say
-Working	Lead Weekly Review Search Page structure
-Developed	Initial Create Page structure
-In progress	One-to-One Monthly Call design
-In progress	UI styling and page navigation
-Pending	Backend validation, database integration and complete CRUD testing
-Pending	Complete role-based access implementation and integration testing
+We also need to resolve any issues identified during testing and prepare the application for final reviewer validation.
 
-These are based on the progress I can verify from our discussions, not a confirmed status report from every team member.
+### 7. Next Steps and Closing
 
-One important recommendation: Before the reviewer meeting, collect the latest status from all seven team members. A reviewer will likely want to know not just what the application looks like, but how much of the actual functionality is working.
+Our immediate priority is to complete the ongoing page designs and navigation flows while progressing with backend implementation.
 
-My strongest suggestion is to include screenshots of the actual JDeveloper pages on Slides 4 and 5. A working Search Page, a Create Page and the dashboard design will make the presentation much more convincing than a slide full of bullet points.
+Following that, we will focus on completing the module-level functionalities, integrating the different modules and performing systematic testing.
+
+We understand that the success of this project is not simply about developing individual OAF pages.
+
+The actual objective is to deliver a centralized, consistent and functional application that addresses the organization's leadership and employee management requirements.
+
+We are progressing towards that objective, and we will continue improving the application based on the requirements and feedback received.
+
+That concludes our project progress presentation.
+
+Thank you for your time and attention. We are happy to receive your feedback and suggestions.
