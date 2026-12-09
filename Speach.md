@@ -5,6 +5,7 @@ The story should be: What we understood, what we have designed and developed, wh
 I've based this on the latest confirmed project updates available through 8 December. I've deliberately avoided claiming that unfinished backend work is complete.
 OPERATION LEAD: Reviewer Presentation Speech
 Suggested duration: 5 to 7 minutes | Audience: Project Reviewer and Management
+```
 1. Opening and project introduction
 Speech:
 
@@ -24,9 +25,10 @@ better visibility, accountability and management.
 
 Our project is being developed using Oracle Application Framework,
 integrated with the Oracle EBS environment."
-````
-2. Understanding and requirement analysis
+
 ```
+2. Understanding and requirement analysis
+````
 "Initially, our team focused on understanding the Business Requirements Document and identifying the functionality expected from each module.
 
 We reviewed the different modules, their fields, validations, lookup values, buttons, navigation requirements and approval workflows.
@@ -115,8 +117,8 @@ That concludes our current progress update.
 
 Thank you. We are happy to receive your feedback and suggestions."
 
-`````
 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 Recommended PPT structure
