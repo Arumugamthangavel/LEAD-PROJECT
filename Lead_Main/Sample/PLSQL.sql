@@ -1,82 +1,79 @@
-
-CREATE OR REPLACE PROCEDURE XXITS_VALIDATE_WEEKLY_REVIEW
-(
-    P_MONTH          IN  VARCHAR2,
-    P_WEEK           IN  VARCHAR2,
-    P_REVIEW_DATE    IN  DATE,
-    P_AGENDA         IN  VARCHAR2,
-    P_ACTION_OWNER   IN  NUMBER,
-    P_CALL_STATUS    IN  VARCHAR2,
-    P_RETURN_STATUS  OUT VARCHAR2,
-    P_ERROR_MESSAGE  OUT VARCHAR2
-)
-AS
-BEGIN
-    P_RETURN_STATUS := 'S';
-    P_ERROR_MESSAGE := NULL;
+procedure xxits_validate_weekly_review  (
+                                            p_month          in  varchar2,
+                                            p_week           in  varchar2,
+                                            p_review_date    in  date,
+                                            p_agenda         in  varchar2,
+                                            p_action_owner   in  number,
+                                            p_call_status    in  varchar2,
+                                            p_return_status  out varchar2,
+                                            p_error_message  out varchar2
+                                        )
+as
+begin
+    p_return_status := 'S';
+    p_error_message := null;
 
     -- Month validation
-    IF P_MONTH IS NULL THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Month is mandatory.';
-        RETURN;
-    END IF;
+    if p_month is null then
+        p_return_status := 'E';
+        p_error_message := 'Month is mandatory.';
+        return;
+    end if;
 
-    IF UPPER(P_MONTH) NOT IN
+    if upper(p_month) not in
        ('JANUARY', 'FEBRUARY', 'MARCH', 'APRIL',
         'MAY', 'JUNE', 'JULY', 'AUGUST',
         'SEPTEMBER', 'OCTOBER', 'NOVEMBER', 'DECEMBER')
-    THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Invalid Month.';
-        RETURN;
-    END IF;
+    then
+        p_return_status := 'E';
+        p_error_message := 'Invalid Month.';
+        return;
+    end if;
 
     -- Week validation
-    IF P_WEEK IS NULL OR
-       P_WEEK NOT IN ('1st', '2nd', '3rd', '4th')
-    THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Select a valid Week.';
-        RETURN;
-    END IF;
+    if p_week is null or
+       p_week not in ('1st', '2nd', '3rd', '4th')
+    then
+        p_return_status := 'E';
+        p_error_message := 'Select a valid Week.';
+        return;
+    end if;
 
     -- Review date validation
-    IF P_REVIEW_DATE IS NULL THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Review Date is mandatory.';
-        RETURN;
-    END IF;
+    if p_review_date is null then
+        p_return_status := 'E';
+        p_error_message := 'Review Date is mandatory.';
+        return;
+    end if;
 
     -- Agenda validation
-    IF TRIM(P_AGENDA) IS NULL THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Weekly Call Agenda is mandatory.';
-        RETURN;
-    END IF;
+    if trim(p_agenda) is null then
+        p_return_status := 'E';
+        p_error_message := 'Weekly Call Agenda is mandatory.';
+        return;
+    end if;
 
     -- Action Owner validation
-    IF P_ACTION_OWNER IS NULL THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Please select an Action Owner.';
-        RETURN;
-    END IF;
+    if p_action_owner is null then
+        p_return_status := 'E';
+        p_error_message := 'Please select an Action Owner.';
+        return;
+    end if;
 
     -- Weekly Call Status validation
-    IF P_CALL_STATUS IS NULL OR
-       P_CALL_STATUS NOT IN ('Yet to Call', 'Completed')
-    THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Invalid Weekly Call Status.';
-        RETURN;
-    END IF;
+    if p_call_status is null or
+       p_call_status not in ('Yet to Call', 'Completed')
+    then
+        p_return_status := 'E';
+        p_error_message := 'Invalid Weekly Call Status.';
+        return;
+    end if;
 
-    P_RETURN_STATUS := 'S';
-    P_ERROR_MESSAGE := 'Validation successful.';
+    p_return_status := 'S';
+    p_error_message := 'Validation successful.';
 
-EXCEPTION
-    WHEN OTHERS THEN
-        P_RETURN_STATUS := 'E';
-        P_ERROR_MESSAGE := 'Validation failed: ' || SQLERRM;
-END;
-/
+exception
+    when others then
+        p_return_status := 'E';
+        p_error_message := 'Validation failed: ' || sqlerrm;
+end;
