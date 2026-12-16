@@ -78,3 +78,72 @@ if ("save".equals(event))
         OAWebBeanConstants.IGNORE_MESSAGES
     );
 }
+
+
+
+
+
+----------------------------------------------------------
+
+
+    
+public void createRiskRow(
+    OAViewObject riskEVO,
+    String callagenda,
+    String month,
+    String week,
+    String date,
+    String teamAchive,
+    String teamRisk,
+    String whatwas,
+    String concern,
+    String leadAction,
+    String deliveryCom,
+    String actionOwn,
+    String status,
+    String empId,
+    String managerId)
+{
+    // Prepare VO if required
+    if (!riskEVO.isPreparedForExecution())
+    {
+        riskEVO.setMaxFetchSize(0);
+        riskEVO.executeQuery();
+    }
+
+    // Create new row
+    OARow row = (OARow)riskEVO.createRow();
+
+    riskEVO.insertRow(row);
+
+    row.setNewRowState(row.STATUS_INITIALIZED);
+
+    // Generate sequence
+    String reviewID = leadReviewAM.getOADBTransaction()
+        .getSequenceValue("XXITS_O_OTO_REVIEW_S").toString();
+
+    // Assign attributes
+    row.setAttribute("ReviewId", reviewID);
+    row.setAttribute("ReviewNum", "ITS-REV-00" + reviewID);
+
+    row.setAttribute("WeeklyCallAgenda", callagenda);
+    row.setAttribute("ReviewMonth", month);
+    row.setAttribute("Week", week);
+    row.setAttribute("MeetingDate", date);
+
+    row.setAttribute("TeamAchievements", teamAchive);
+    row.setAttribute("TeamRiskRegister", teamRisk);
+    row.setAttribute("WhatWasLearned", whatwas);
+    row.setAttribute("Concerns", concern);
+
+    row.setAttribute("LeadActionForConcerns", leadAction);
+    row.setAttribute("DeliveryCompleted", deliveryCom);
+    row.setAttribute("ActionOwner", actionOwn);
+    row.setAttribute("WeeklyCallStatus", status);
+
+    row.setAttribute("EmpId", empId);
+    row.setAttribute("ManagerId", managerId);
+
+    row.setAttribute("Status", "Save");
+}
+
