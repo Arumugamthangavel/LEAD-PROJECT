@@ -4,20 +4,20 @@ if ("save".equals(event))
     writeLog(pageContext, "Inside Save Event", 4);
 
     // Temporary VO
-    OAViewObject tmpEVO = (OAViewObject)leadReviewAM.findViewObject("TmpEVO");
+    OAViewObject tmpEVO = (OAViewObject)leadReviewAM.findViewObject("tlrEVO");
 
     // Actual database VO
-    OAViewObject riskEVO =(OAViewObject)leadReviewAM.findViewObject("LrEVO");
+    OAViewObject riskEVO =(OAViewObject)leadReviewAM.findViewObject("lrEVO");
 
     // Prepare actual VO
-    if (!riskEVO.isPreparedForExecution())
+    if (!lrEVO.isPreparedForExecution())
     {
-        riskEVO.setMaxFetchSize(0);
-        riskEVO.executeQuery();
+        lrEVO.setMaxFetchSize(0);
+        lrEVO.executeQuery();
     }
 
     // Iterate through temporary VO records
-    for (Row tmpRow = tmpEVO.first();
+    for (Row tmpRow = tlrEVO.first();
          tmpRow != null;
          tmpRow = tmpEVO.next())
     {
@@ -44,7 +44,7 @@ if ("save".equals(event))
 
         // Create actual database row
         createRiskRow(
-            riskEVO,
+            lrEVO,
             callagenda,
             month,
             week,
@@ -88,7 +88,7 @@ if ("save".equals(event))
 
     
 public void createRiskRow(
-    OAViewObject riskEVO,
+    OAViewObject lrEVO,
     String callagenda,
     String month,
     String week,
@@ -105,10 +105,10 @@ public void createRiskRow(
     String managerId)
 {
     // Prepare VO if required
-    if (!riskEVO.isPreparedForExecution())
+    if (!lrEVO.isPreparedForExecution())
     {
-        riskEVO.setMaxFetchSize(0);
-        riskEVO.executeQuery();
+        lrEVO.setMaxFetchSize(0);
+        lrEVO.executeQuery();
     }
 
     // Create new row
