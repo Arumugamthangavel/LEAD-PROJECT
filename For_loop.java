@@ -5,7 +5,6 @@ if ("save".equals(event))
 
     // Temporary VO
     OAViewObject tmpEVO = (OAViewObject)leadReviewAM.findViewObject("tlrEVO");
-
     // Actual database VO
     OAViewObject riskEVO =(OAViewObject)leadReviewAM.findViewObject("lrEVO");
 
